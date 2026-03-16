@@ -14,20 +14,26 @@ Before diving into the problems, ensure you are familiar with these core concept
 
 ## 📝 Practice Problems
 
-### Problem 1: Sum of N Numbers
+### Problem 1: The Summation Challenge
 **File:** `problem_1.py`  
-Write a program that asks the user for a number **N** and prints the sum of all numbers from 1 to **N**.
-- **Example:** Input `5` → Output `15` (1+2+3+4+5).
+Write a program that asks for an integer **N** and calculates the sum of all integers from 1 to **N**.
+- **Constraint:** If $N \leq 0$, the sum should be 0.
+- **Constraint:** Output must be the exact sentence: `The sum of numbers from 1 to [N] is [Result].`
+- **Example:** Input `5` → `The sum of numbers from 1 to 5 is 15`.
 
-### Problem 2: Palindrome Checker
+### Problem 2: Palindrome Pro
 **File:** `problem_2.py`  
-Check whether a word is a **palindrome** (reads the same forward and backward).
-- **Example:** `racecar` is a palindrome, while `hello` is not.
+Determine if a word or phrase reads the same forward and backward.
+- **Constraint:** Must be **case-insensitive** (e.g., "Level").
+- **Constraint:** Must **ignore spaces** (e.g., "taco cat").
+- **Output Format:** `Result: Palindrome` or `Result: Not a Palindrome`.
 
-### Problem 3: Find the Largest Number
+### Problem 3: The Maximum Hunt
 **File:** `problem_3.py`  
-Given **N** numbers, identify and print the largest value among them.
-- **Example:** Input `3 7 2 9 4` → Output `9`.
+Identify the largest value among a set of numbers.
+- **Constraint:** Handle **negative numbers** correctly (e.g., `-5` is larger than `-10`).
+- **Constraint:** Check if the actual number of inputs matches the expected count **N**.
+- **Output Format:** `Largest number: [result]`.
 
 ---
 

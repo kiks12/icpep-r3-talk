@@ -1,16 +1,23 @@
 
 """
-PROBLEM #2
+PROBLEM #2: Palindrome Pro
 
-Write a program that checks whether a word is a palindrome. A palindrome is a word that reads the same forward and backward.
+Write a program that checks whether a word or phrase is a palindrome.
 
-Sample: 
-Input: racecar
-Output: Palindrome
+Technical Constraints:
+1. The check must be case-insensitive (e.g., "Level" is a palindrome).
+2. The program must ignore spaces (e.g., "taco cat" is a palindrome).
+3. The output must strictly be "Result: Palindrome" or "Result: Not a Palindrome".
+
+Sample:
+Input: Racecar
+Output: Result: Palindrome
+
+Input: taco cat
+Output: Result: Palindrome
 
 Input: hello
-Output: Not a Palindrome
-
+Output: Result: Not a Palindrome
 """
 
 def main():
