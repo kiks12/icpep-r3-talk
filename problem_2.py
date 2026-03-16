@@ -14,7 +14,7 @@ Output: Not a Palindrome
 """
 
 def main():
-    print("")
+    print("Hello Problem 2")
 
 if __name__ == "__main__":
     main()

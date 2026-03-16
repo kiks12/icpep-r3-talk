@@ -11,7 +11,7 @@ Output: 15
 """
 
 def main():
-    print("")
+    print("Hello Problem 1")
 
 if __name__ == "__main__":
     main()
