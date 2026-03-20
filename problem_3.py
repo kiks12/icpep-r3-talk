@@ -26,7 +26,20 @@ Largest number: -5
 """
 
 def main():
-    print("Hello Problem 3")
+    print("Input:")
+    n = int(input(""))
+    l = list(map(lambda x: int(x), list(input("").split(" "))))
+    largest = l[0]
+    
+    for i in l:
+        if i > largest:
+            largest = i
+            
+    print("Output:")
+    if n != len(l):
+        print("Length Not Matching")
+        
+    print("Largest Number:", largest)
 
 if __name__ == "__main__":
     main()

@@ -18,10 +18,20 @@ Output: Result: Palindrome
 
 Input: hello
 Output: Result: Not a Palindrome
+
 """
 
 def main():
-    print("Hello Problem 2")
+    string = str(input("Input: ")).lower()
+    string = string.replace(" ", "")
+    is_palindrome = False
+    
+    is_palindrome = string == string[::-1]
+    
+    if is_palindrome:
+        print("Output: Result: Palindrome")
+    else:
+        print("Output: Result: Not a Palindrome")
 
 if __name__ == "__main__":
     main()

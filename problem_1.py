@@ -17,7 +17,13 @@ Output: The sum of numbers from 1 to -3 is 0
 """
 
 def main():
-    print("Hello Problem 1")
+    n = int(input("Input: "))
+    sum_of_ints = 0
+    
+    for i in range(1, n+1):
+        sum_of_ints += i
+    
+    print(f"Output: The sum of numbers from 1 to {n} is {sum_of_ints}")
 
 if __name__ == "__main__":
     main()
